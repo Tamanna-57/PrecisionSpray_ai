@@ -1,0 +1,15 @@
+# YOLOv8 dataset config (copy to ml/data.yaml and edit paths).
+# Expected YOLO layout:
+#   dataset/
+#     images/{train,val}/*.jpg
+#     labels/{train,val}/*.txt   # one row per box: <class> <xc> <yc> <w> <h> (normalised)
+
+path: ./dataset        # dataset root
+train: images/train
+val: images/val
+
+# Keep it simple: 2 classes. The whole pipeline treats "weed" (and pest/disease)
+# as spray targets and leaves "crop" alone.
+names:
+  0: crop
+  1: weed
